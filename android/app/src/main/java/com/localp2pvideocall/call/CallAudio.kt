@@ -68,7 +68,7 @@ class CallAudio(context: Context, private val onInterruption: (Boolean) -> Unit)
         }
     }
 
-    // ponytail: routing is decided once, when the call starts. Plugging a headset in mid-call is not
+    // Note: routing is decided once, when the call starts. Plugging a headset in mid-call is not
     // followed; add an AudioDeviceCallback here if that matters.
     @Suppress("DEPRECATION")
     private fun routeAudio() {

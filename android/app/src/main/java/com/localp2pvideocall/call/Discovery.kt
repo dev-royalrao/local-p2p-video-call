@@ -87,7 +87,7 @@ class Discovery(
         }
     }
 
-    // ponytail: resolveService is deprecated on API 34+ (registerServiceInfoCallback replaces it) but still
+    // Note: resolveService is deprecated on API 34+ (registerServiceInfoCallback replaces it) but still
     // works on every version; one code path for minSdk 24..37 beats two.
     @Suppress("DEPRECATION")
     private fun resolveNext() { // caller holds the resolveQueue lock

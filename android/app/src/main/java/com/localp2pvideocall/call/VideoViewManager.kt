@@ -12,7 +12,7 @@ import java.util.WeakHashMap
 
 /** One OpenGL context shared by the camera, the video codecs and every renderer. */
 object Rtc {
-    // ponytail: lives for the whole process (a few KB); creating/destroying it per call buys nothing.
+    // Note: lives for the whole process (a few KB); creating/destroying it per call buys nothing.
     val eglBase: EglBase by lazy { EglBase.create() }
 }
 
