@@ -36,8 +36,9 @@ the server, discovery, the camera, audio and WebRTC.
 
 ## Quick start: install the APK
 
-1. Copy the APK (`P2PVideoCall.apk` from the release, or one you built yourself) to **both** phones and install it.
-   Allow "install from unknown sources" if Android asks.
+1. Download **`P2PVideoCall.apk`** from the [latest release](https://github.com/dev-royalrao/local-p2p-video-call/releases/latest) onto **both** phones and install it.
+   Allow "install from unknown sources" if Android asks. The APK is built for 64-bit ARM phones (`arm64-v8a`),
+   which covers practically every Android phone from the last several years.
 2. Put both phones on the **same Wi-Fi**, or turn on the hotspot on one phone and connect the other phone to it.
 3. **Phone A:** open the app, tap **Be the Host**, then **Start server**. You'll see a room code like `K7QF2M` and an address like `192.168.1.23:8890`.
 4. **Phone B:** open the app and tap **Be the Client**. Phone A appears under *Hosts on this network*. Tap it.
@@ -84,6 +85,7 @@ cd android
 ```
 
 The APK is written to `android/app/build/outputs/apk/release/app-release.apk`.
+To build only for 64-bit phones (smaller and faster), add `-PreactNativeArchitectures=arm64-v8a`.
 It is signed with the debug keystore that ships with the React Native template, which is fine for testing
 and **not** for publishing on the Play Store.
 
